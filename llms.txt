@@ -1,0 +1,44 @@
+# BindYourChat
+
+> Turn your chat into a book: chapters by month, photos, emojis and your own numbers. The file stays on your device. Free to design, print as PDF.
+
+- Export the chat: Open the chat in your messenger and choose “Export chat”. You get a text file or a ZIP.
+- Select and design: Set the period, names and colors. Leave out messages that contain certain words.
+- Print and bind: As a PDF in 5.5 × 8.5 inches, A5 or square. A copy shop or online printer binds it.
+
+## Prices
+- Chat book: €9.90 (Up to 600 pages as a PDF, with cover page and your numbers)
+
+Orders are not open yet. Designing and the preview are free.
+
+## Questions
+
+### Is my chat uploaded?
+No. The file is only read in your browser. It is not transmitted and not stored. When you close the page, it is gone.
+
+### Which files work?
+The text export of common messengers as TXT or ZIP, and exports in JSON format. If you export with media, the photos go into the book too.
+
+### May I simply print the chat?
+Only privately and if everyone involved agrees. A chat also contains the words and pictures of other people. Ask them first.
+
+### Can I leave out embarrassing parts?
+Yes. You choose the period and enter words. Every message with one of these words is then missing from the book. Please still read the whole preview.
+
+### Can I change names?
+Yes. For each person you enter the name that should appear in the book, such as a nickname.
+
+### What happens to videos and voice messages?
+They cannot be printed and are left out. The book replaces links with the word “link”.
+
+### How many pages will it be?
+The preview shows it right away. For very long chats, make one volume per year.
+
+### Do I get a bound book?
+You get a PDF file. Have it printed and bound wherever you like.
+
+## Languages
+- English: https://nameyourframe.github.io/bindyourchat/
+- Deutsch: https://nameyourframe.github.io/bindyourchat/de.html
+- Español: https://nameyourframe.github.io/bindyourchat/es.html
+- Français: https://nameyourframe.github.io/bindyourchat/fr.html
