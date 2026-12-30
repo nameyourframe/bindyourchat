@@ -1,12 +1,13 @@
 # BindYourChat
 
-> Turn your chat into a book: chapters by month, photos, emojis and your own numbers. The file stays on your device. Free to design, print as PDF.
+> Your year in chat as an animated review with music, pictures and lots of numbers, plus the chat book as a PDF. The chat stays on your device. Free to design.
 
-- Export the chat: Open the chat in your messenger and choose “Export chat”. You get a text file or a ZIP.
-- Select and design: Set the period, names and colors. Leave out messages that contain certain words.
-- Print and bind: As a PDF in 5.5 × 8.5 inches, A5 or square. A copy shop or online printer binds it.
+- Export the chat: Open the chat in your messenger and choose “Export chat”, ideally with media. You get a text file or a ZIP.
+- Watch and adjust: Choose the year, names, colors and cards, and add your own pictures. Leave out messages that contain certain words.
+- Share or print: The review as a vertical video, the book as a PDF for the copy shop.
 
 ## Prices
+- Chat year in review: €4.99 (A vertical video with music, up to 23 cards)
 - Chat book: €9.90 (Up to 600 pages as a PDF, with cover page and your numbers)
 
 Orders are not open yet. Designing and the preview are free.
@@ -16,10 +17,16 @@ Orders are not open yet. Designing and the preview are free.
 ### Is my chat uploaded?
 No. The file is only read in your browser. It is not transmitted and not stored. When you close the page, it is gone.
 
+### What does the year in review show?
+For example how many messages you wrote, your top words and emojis, the longest message, the busiest day, your time of day, who replies faster and how often you laughed. You can switch off any card.
+
+### Can I add my own pictures?
+Yes, up to 12. Photos from the chat are added automatically if you export with media.
+
 ### Which files work?
 The text export of common messengers as TXT or ZIP, and exports in JSON format. If you export with media, the photos go into the book too.
 
-### May I simply print the chat?
+### May I simply print or share the chat?
 Only privately and if everyone involved agrees. A chat also contains the words and pictures of other people. Ask them first.
 
 ### Can I leave out embarrassing parts?
@@ -27,6 +34,12 @@ Yes. You choose the period and enter words. Every message with one of these word
 
 ### Can I change names?
 Yes. For each person you enter the name that should appear in the book, such as a nickname.
+
+### How are the top words counted?
+Filler words like “and” or “I” do not count, and neither do greetings like “good morning”. Otherwise every review would look the same.
+
+### Where does the music come from?
+It is a little tune of our own that your device generates itself. You can switch it off.
 
 ### What happens to videos and voice messages?
 They cannot be printed and are left out. The book replaces links with the word “link”.
