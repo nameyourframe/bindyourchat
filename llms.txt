@@ -1,14 +1,14 @@
 # BindYourChat
 
-> Your year in chat as an animated review with music, pictures and lots of numbers, plus the chat book as a PDF. The chat stays on your device. Free to design.
+> Your year in chat as a personal film: more than 40 cards with topics, sweetest messages, photos, a mosaic and fireworks, plus the chat book as a PDF. The chat stays on your device.
 
 - Export the chat: Open the chat in your messenger and choose “Export chat”, ideally with media. You get a text file or a ZIP.
-- Watch and adjust: Choose the year, names, colors and cards, and add your own pictures. Leave out messages that contain certain words.
+- Make it personal: Photos of the people, your own words at the start and end, colors, cards and closing scene. Leave out messages that contain certain words.
 - Share or print: The review as a vertical video, the book as a PDF for the copy shop.
 
 ## Prices
-- Chat year in review: €4.99 (A vertical video with music, up to 23 cards)
-- Chat book: €9.90 (Up to 600 pages as a PDF, with cover page and your numbers)
+- Chat year in review: €2.99 (A vertical video with music, more than 40 cards, mosaic and closing scene)
+- Chat book: €4.99 (All messages as a PDF for printing)
 
 Orders are not open yet. Designing and the preview are free.
 
@@ -18,10 +18,16 @@ Orders are not open yet. Designing and the preview are free.
 No. The file is only read in your browser. It is not transmitted and not stored. When you close the page, it is gone.
 
 ### What does the year in review show?
-For example how many messages you wrote, your top words and emojis, the longest message, the busiest day, your time of day, who replies faster and how often you laughed. You can switch off any card.
+More than 40 cards: your ten main topics, the sweetest message, pet names, favorite food, hearts, apologies, fights and making up, who wakes up first and who has the last word, plus all the numbers. Your names are on every card. You can switch off any card.
 
 ### Can I add my own pictures?
-Yes, up to 12. Photos from the chat are added automatically if you export with media.
+Yes. Every person in the chat can have a photo, plus up to 12 pictures of your own. Photos from the chat are added automatically if you export with media. At the end all pictures form a mosaic, and you choose what it shows.
+
+### Why are the pictures from the chat missing?
+When exporting, the messenger asks whether to include media. Choose “Attach media” or “Include media”. Some phones then save many single files instead of a ZIP. In that case select all files together and we match them.
+
+### How do you recognize topics, fights and sweet messages?
+With word lists in four languages, right on your device and without AI. It is an estimate, not a judgment about you. You can pick the sweetest message yourself, and you can switch off any card.
 
 ### Which files work?
 The text export of common messengers as TXT or ZIP, and exports in JSON format. If you export with media, the photos go into the book too.
