@@ -7,7 +7,7 @@
 - Share or print: The review as a vertical video, the book as a PDF for the copy shop.
 
 ## Prices
-- Chat year in review: €2.99 (A vertical video with music, more than 40 cards, mosaic and closing scene)
+- Chat year in review: €2.99 (A vertical video with music, more than 40 cards, mosaic and closing scene, in two sizes for smartphone and desktop)
 - Chat book: €4.99 (All messages as a PDF for printing)
 
 Orders are not open yet. Designing and the preview are free.
@@ -46,6 +46,9 @@ Filler words like “and” or “I” do not count, and neither do greetings li
 
 ### Where does the music come from?
 It is a little tune of our own that your device generates itself. You can switch it off.
+
+### How large is the video?
+You get two versions as MP4. The smartphone version has 720 × 1280 pixels and about 6 MB per minute, the desktop version 1080 × 1920 and about 15 MB per minute. The smartphone version is easier to send.
 
 ### What happens to videos and voice messages?
 They cannot be printed and are left out. The book replaces links with the word “link”.
