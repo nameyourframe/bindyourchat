@@ -48,7 +48,7 @@ Filler words like “and” or “I” do not count, and neither do greetings li
 It is a little tune of our own that your device generates itself. You can switch it off.
 
 ### How large is the video?
-You get two versions as MP4. The smartphone version has 720 × 1280 pixels and about 6 MB per minute, the desktop version 1080 × 1920 and about 15 MB per minute. The smartphone version is easier to send.
+You get two versions as MP4. The smartphone version has 720 × 1280 pixels and about 6 MB per minute, the desktop version 1080 × 1920 and about 15 MB per minute. The smartphone version is easier to send. The very end shows a short note about NameYourFrame. You can switch it off in the list of cards.
 
 ### What happens to videos and voice messages?
 They cannot be printed and are left out. The book replaces links with the word “link”.
